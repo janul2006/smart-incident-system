@@ -152,7 +152,7 @@ export default function Home() {
             <div className="bg-gray-900 p-4 rounded-lg w-[90%] md:w-[600px]">
             
             <div className="flex justify-between items-center mb-2">
-                <h2 className="text-lg font-semibold">📍 Select Location</h2>
+                <h2 className="text-lg font-semibold"> Select Location</h2>
                 <button
                 onClick={() => setShowPicker(false)}
                 className="text-red-400"
