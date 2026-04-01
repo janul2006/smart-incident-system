@@ -159,16 +159,20 @@ http://localhost:5173
 ##  Screenshots
 
 * Incident Dashboard UI
-  <img width="1465" height="555" alt="image" src="https://github.com/user-attachments/assets/4bbe116a-7825-45d9-b833-a371dfc6a5be" />
+* 
+ <img width="1465" height="555" alt="image" src="https://github.com/user-attachments/assets/4bbe116a-7825-45d9-b833-a371dfc6a5be" />
 
 * Interactive Map with Markers
-  <img width="1347" height="511" alt="image" src="https://github.com/user-attachments/assets/79649341-8ee6-4bef-972f-f1c07532cce4" />
+* 
+<img width="1347" height="511" alt="image" src="https://github.com/user-attachments/assets/79649341-8ee6-4bef-972f-f1c07532cce4" />
 
 * Location Picker Modal
-  <img width="763" height="610" alt="image" src="https://github.com/user-attachments/assets/e9324c01-4ddc-419d-ad04-25362208698f" />
+* 
+<img width="763" height="610" alt="image" src="https://github.com/user-attachments/assets/e9324c01-4ddc-419d-ad04-25362208698f" />
 
 * Analytics Chart
-  <img width="1341" height="483" alt="image" src="https://github.com/user-attachments/assets/04984c2f-c370-4ccb-87d6-08b4f717d60c" />
+* 
+<img width="1341" height="483" alt="image" src="https://github.com/user-attachments/assets/04984c2f-c370-4ccb-87d6-08b4f717d60c" />
 
 
 ---
